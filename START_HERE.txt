@@ -1,0 +1,53 @@
+═══════════════════════════════════════════════════
+    🎮 TARUS - Quick Start Guide 🎮
+═══════════════════════════════════════════════════
+
+You just opened the project in Visual Studio? Great!
+
+📍 WHERE IS DEBUG/RELEASE?
+   → Look at the TOP TOOLBAR (center area)
+   → You'll see a dropdown that says "x64-Debug"
+   → Click it and select "x64-Release"
+
+🔨 HOW TO BUILD?
+   → Press Ctrl + Shift + B
+   → Or: Build → Build All
+
+▶️ HOW TO RUN?
+   → Press Ctrl + F5 (run without debugger - BETTER!)
+   → Or: Press the green play button ▶ at top
+
+📂 WHERE IS THE .EXE?
+   → After building, check the OUTPUT window
+   → View → Output (or Ctrl + Alt + O)
+   → Look for: "TARUS.vcxproj -> [path]\TARUS.exe"
+   → Usually in: out\build\x64-Release\TARUS.exe
+
+❌ ERRORS?
+   → Check Output window (View → Output)
+   → Select "CMake" from dropdown
+   → Common issue: SDL2 not found
+     Solution: Install vcpkg + SDL2
+     See: VISUAL_STUDIO_GUIDE.md
+
+📖 DETAILED HELP:
+   → VISUAL_STUDIO_GUIDE.md - Complete VS walkthrough
+   → HOW_TO_RUN.md - Full instructions
+   → BUILD_INSTRUCTIONS.md - Troubleshooting
+
+═══════════════════════════════════════════════════
+⚡ QUICK BUILD & RUN:
+   1. Select "x64-Release" (top toolbar)
+   2. Press Ctrl + Shift + B (build)
+   3. Press Ctrl + F5 (run)
+   4. Enjoy! 🎉
+═══════════════════════════════════════════════════
+
+🎮 CONTROLS WHEN PLAYING:
+   - LEFT MOUSE: Propel toward cursor
+   - B: Toggle bloom on/off
+   - [ ]: Adjust bloom intensity
+   - 1-4: Time scale
+   - ESC: Exit
+
+Have fun playing TARUS! ✨

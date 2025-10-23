@@ -1,0 +1,76 @@
+═══════════════════════════════════════════════════════════════
+  HOW TO PUSH TARUS TO GITHUB (You're logged in Chrome)
+═══════════════════════════════════════════════════════════════
+
+Since you're already logged into GitHub in Chrome, here's the easiest way:
+
+OPTION 1: Upload via GitHub Web Interface
+──────────────────────────────────────────
+
+1. Go to: https://github.com/chromahubz/tarusgameg
+
+2. Click "uploading an existing file" or "Add file" → "Upload files"
+
+3. Drag and drop the ENTIRE osmos-remake folder contents
+
+4. Scroll down, click "Commit changes"
+
+5. GitHub Actions will automatically build TARUS.exe!
+
+6. After 2-3 minutes, go to "Actions" tab → Download artifact
+
+
+OPTION 2: Use GitHub Desktop (Easiest for Future Updates)
+──────────────────────────────────────────────────────────
+
+1. Download GitHub Desktop: https://desktop.github.com/
+
+2. Install and login with your GitHub account
+
+3. File → Add Local Repository → Select: /home/ubuntu/Desktop/claudecode/osmos-remake
+
+4. Click "Publish repository"
+
+5. Repository name: tarusgameg
+
+6. Click "Publish"
+
+Done! Future updates: just click "Push origin"
+
+
+OPTION 3: Command Line with Browser Auth
+─────────────────────────────────────────
+
+Run these commands in terminal:
+
+cd /home/ubuntu/Desktop/claudecode/osmos-remake
+
+# Install GitHub CLI
+sudo snap install gh
+
+# Login (will open browser)
+gh auth login
+
+# Push
+git push -u origin main
+
+
+═══════════════════════════════════════════════════════════════
+  AFTER PUSHING
+═══════════════════════════════════════════════════════════════
+
+1. Go to: https://github.com/chromahubz/tarusgameg
+
+2. Click "Actions" tab
+
+3. Wait 2-3 minutes for build to complete
+
+4. Click the workflow run → Scroll to "Artifacts"
+
+5. Download "TARUS-Windows-x64"
+
+6. Unzip and run TARUS.exe on Windows!
+
+═══════════════════════════════════════════════════════════════
+
+RECOMMENDED: Use GitHub Desktop (Option 2) - easiest for ongoing development!
